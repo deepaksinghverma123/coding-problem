@@ -5,5 +5,10 @@
     "description": "Given an array of integers...",
     "solution": "class Solution { ... }"
   },
-  ...
+  {
+    "id": 2,
+    "title": "Reverse Integer",
+    "description": "Given a signed 32-bit integer...",
+    "solution": "class Solution { ... }"
+  }
 ]
